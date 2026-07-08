@@ -1,0 +1,228 @@
+{
+  "branding": {
+    "name": "Infinity Hub Tech Solutions",
+    "logo": "Globe2",
+    "slogan": "We build websites, backend systems, frontend apps, POS solutions, and admin dashboards for modern businesses",
+    "email": "hello@infinityhubtech.com",
+    "phone": "+254 700 000 000",
+    "address": "Nairobi, Kenya"
+  },
+  "services": [
+    {
+      "id": "srv_1",
+      "title": "Website Development",
+      "category": "Web",
+      "description": "High-performing websites and landing pages designed to grow your brand and convert visitors into customers.",
+      "price": 65000,
+      "billing": "one-time",
+      "icon": "Globe2",
+      "features": [
+        "Responsive design",
+        "SEO-ready structure",
+        "Fast loading pages"
+      ]
+    },
+    {
+      "id": "srv_2",
+      "title": "Backend Systems",
+      "category": "Backend",
+      "description": "Reliable APIs, database architecture, and business logic for scalable digital products and operations.",
+      "price": 110000,
+      "billing": "monthly",
+      "icon": "Rocket",
+      "features": [
+        "REST APIs",
+        "Database design",
+        "Automation workflows"
+      ]
+    },
+    {
+      "id": "srv_3",
+      "title": "Frontend Applications",
+      "category": "Frontend",
+      "description": "Interactive dashboards, portals, and sleek interfaces that make complex work simple for users.",
+      "price": 90000,
+      "billing": "monthly",
+      "icon": "Compass",
+      "features": [
+        "React interfaces",
+        "Admin panels",
+        "User-friendly UX"
+      ]
+    },
+    {
+      "id": "srv_4",
+      "title": "POS & Business Systems",
+      "category": "POS",
+      "description": "Point-of-sale software and business tools built for retail, hospitality, and service companies.",
+      "price": 140000,
+      "billing": "one-time",
+      "icon": "ShieldCheck",
+      "features": [
+        "Sales workflow",
+        "Inventory control",
+        "Reporting dashboards"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "title": "Retail Growth Portal",
+      "description": "A full business portal with product listings, services, and an integrated admin dashboard for quick updates.",
+      "category": "Web App",
+      "tags": [
+        "React",
+        "Node.js",
+        "Admin Panel"
+      ],
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+      "link": "#contact"
+    },
+    {
+      "id": "proj_2",
+      "title": "Service Operations Dashboard",
+      "description": "An internal operations platform that brings order management, reporting, and team workflows into one place.",
+      "category": "Backend",
+      "tags": [
+        "Backend",
+        "Analytics",
+        "Automation"
+      ],
+      "image": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80",
+      "link": "#contact"
+    },
+    {
+      "id": "proj_3",
+      "title": "POS Experience Upgrade",
+      "description": "A modern retail workflow redesign that improved order handling and reporting for a busy business team.",
+      "category": "POS",
+      "tags": [
+        "POS",
+        "Retail",
+        "Reporting"
+      ],
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80",
+      "link": "#contact"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test_1",
+      "name": "Amina Otieno",
+      "role": "COO",
+      "company": "Northstar Retail",
+      "comment": "Infinity Hub helped us launch a professional site and an admin dashboard that made updates effortless.",
+      "rating": 5,
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "test_2",
+      "name": "David Mwangi",
+      "role": "Founder",
+      "company": "Sage Solutions",
+      "comment": "Their backend and frontend work was fast, reliable, and easy to scale as our business grew.",
+      "rating": 5,
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "test_3",
+      "name": "Sarah Kibet",
+      "role": "Operations Lead",
+      "company": "Brightline Stores",
+      "comment": "The POS system and dashboard gave us clarity, speed, and confidence in our daily operations.",
+      "rating": 4,
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "ws_CO_06072026184719570798699205",
+      "serviceId": "srv_2",
+      "serviceTitle": "Mobile App Engineering",
+      "price": 4500,
+      "customerName": "james",
+      "customerPhone": "254798699205",
+      "userId": "usr_1783352819053",
+      "status": "Failed",
+      "checkoutRequestId": "ws_CO_06072026184719570798699205",
+      "timestamp": "2026-07-06T15:47:17.836Z",
+      "retryCount": 0,
+      "mode": "sandbox",
+      "merchantRequestId": "84cb-4c6e-91a0-4fba293e705365494",
+      "errorCode": "1",
+      "errorMessage": "The balance is insufficient for the transaction."
+    },
+    {
+      "id": "ws_CO_07072026220711272798699205",
+      "serviceId": "srv_2",
+      "serviceTitle": "Mobile App Engineering",
+      "price": 4500,
+      "customerName": "james",
+      "customerPhone": "254798699205",
+      "status": "Failed",
+      "checkoutRequestId": "ws_CO_07072026220711272798699205",
+      "timestamp": "2026-07-07T19:07:08.993Z",
+      "retryCount": 0,
+      "mode": "sandbox",
+      "merchantRequestId": "58c3-464f-b59d-de06f0e595a973644",
+      "errorCode": "1032",
+      "errorMessage": "Request Cancelled by user."
+    },
+    {
+      "id": "ws_CO_07072026220914552798699205",
+      "serviceId": "srv_1783451330850",
+      "serviceTitle": "Web test",
+      "price": 1,
+      "customerName": "james",
+      "customerPhone": "254798699205",
+      "status": "Completed",
+      "checkoutRequestId": "ws_CO_07072026220914552798699205",
+      "timestamp": "2026-07-07T19:09:12.146Z",
+      "retryCount": 0,
+      "mode": "sandbox",
+      "merchantRequestId": "58c3-464f-b59d-de06f0e595a973730"
+    }
+  ],
+  "inquiries": [],
+  "config": {
+    "mpesaMode": "sandbox",
+    "consumerKey": "Iw1YIOkiGp1Ruv5WnlLUD6QNDThLY2RHYCrAYTRTSKWiiqxU",
+    "consumerSecret": "CeXG5a1YbysQ7lbBVj59cA5bMW6lAtiPPMpp0WMki8AGplb4PV21ehRXQvjGA0pI",
+    "shortcode": "174379",
+    "passkey": "bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919",
+    "adminPassword": "admin"
+  },
+  "users": [
+    {
+      "id": "usr_1783352819053",
+      "name": "james",
+      "email": "jamesnzolya@gmail.com",
+      "phone": "254798699205",
+      "password": "james"
+    },
+    {
+      "id": "usr_1783353836944",
+      "name": "Henry",
+      "email": "mwangihenry622@gmail.com",
+      "phone": "254793802464",
+      "password": "1234"
+    },
+    {
+      "id": "usr_1783451479532",
+      "name": "james",
+      "email": "nzolyajames@gmail.com",
+      "phone": "254745440320",
+      "password": "james"
+    }
+  ],
+  "admins": [
+    {
+      "id": "admin_default",
+      "username": "admin",
+      "name": "System Administrator",
+      "password": "admin",
+      "createdAt": "2026-07-08T14:00:00.000Z"
+    }
+  ]
+}
