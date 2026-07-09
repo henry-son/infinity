@@ -22,8 +22,9 @@ import {
   TrendingUp,
   Users,
   Zap,
+  CreditCard,
 } from 'lucide-react';
-import type { Branding, Project, Service, Testimonial, Subscription } from './types';
+import type { Branding, Project, Service, Subscription, Testimonial } from './types';
 import AdminDashboard from './components/AdminDashboard';
 import MpesaPaymentModal from './components/MpesaPaymentModal';
 
@@ -127,6 +128,7 @@ export default function App() {
   const [testimonials, setTestimonials] = useState<Testimonial[]>(fallbackTestimonials);
   const [showAdminModal, setShowAdminModal] = useState(false);
   const [selectedServiceForPayment, setSelectedServiceForPayment] = useState<Service | null>(null);
+  const [lastCompletedSubscription, setLastCompletedSubscription] = useState<Subscription | null>(null);
 
   useEffect(() => {
     const loadBrandingAndContent = async () => {
@@ -373,18 +375,17 @@ export default function App() {
 
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {services.map((service) => (
-              <div key={service.id} className="flex h-full flex-col rounded-3xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-indigo-600/50 hover:bg-slate-900/90">
+              <div key={service.id} className="flex h-full flex-col rounded-3xl border border-slate-800 bg-slate-900/70 p-6">
                 <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-500/10 text-indigo-300">
                   {service.icon ? <span className="text-lg">{service.icon}</span> : <Briefcase className="h-5 w-5" />}
                 </div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-slate-500">{service.category}</p>
                 <h3 className="mt-2 text-xl font-semibold text-white">{service.title}</h3>
-                
                 <div className="my-4 flex items-baseline gap-2 border-b border-slate-800 pb-3">
                   <p className="text-2xl font-bold text-indigo-400">KES {service.price.toLocaleString()}</p>
                   <p className="text-xs text-slate-400">/ {service.billing === 'monthly' ? 'month' : 'one-time'}</p>
                 </div>
-                
+
                 <p className="flex-1 text-sm leading-7 text-slate-400">{service.description}</p>
                 <ul className="mt-5 space-y-2 mb-6">
                   {service.features?.map((feature) => (
@@ -394,8 +395,9 @@ export default function App() {
                     </li>
                   ))}
                 </ul>
-                
+
                 <button
+                  type="button"
                   onClick={() => setSelectedServiceForPayment(service)}
                   className="w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 text-sm uppercase tracking-wider transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
@@ -553,6 +555,14 @@ export default function App() {
               .then(data => setBranding(data))
               .catch(err => console.error('Failed to refresh branding:', err));
           }}
+        />
+      )}
+
+      {selectedServiceForPayment && (
+        <MpesaPaymentModal
+          service={selectedServiceForPayment}
+          onClose={() => setSelectedServiceForPayment(null)}
+          onSuccess={() => setSelectedServiceForPayment(null)}
         />
       )}
     </div>
